@@ -1,0 +1,218 @@
+html{
+font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+//margin: 0;
+}
+body {
+background color: solid white;
+
+}
+header {
+}
+#navigation {
+background-color: #5D0AAB; /* Black background color */
+position: fixed; /* Make it stick/fixed */
+top: 0; /* Stay on top */
+width: 100%; /* Full width */
+transition: top 0.3s; /* Transition effect when sliding down (and up) */
+}
+/* Style the navbar links */
+#navigation ul{
+list-style-type: none;
+margin: 0;
+padding: 10px;
+}
+#navigation ul li {
+text-align: center;
+
+}
+#navigation a {
+float: left;
+display: block;
+color: white;
+text-align: center;
+padding: 15px;
+text-decoration: none;
+font-size: 17px;
+cursor: pointer;
+
+}
+#navigation li a.active {
+background-color: orange;
+color: white;
+}
+#navigation li a:hover:not(.active) {
+background-color:  #EB1721;
+color: white;
+}
+header .logo {
+margin-top: 100px;
+}
+a{
+text-decoration: none;
+color: Black;
+}
+li{
+list-style-type: none;
+}
+form .search{
+margin-bottom: 10px;
+}
+.search input .keyword[type=text] {
+width: 150px;
+height: 20px;
+border: 2px ;
+border-radius: 4px;
+font-size: 16px;
+background-color: white;
+-webkit-transition: width 0.4s ease-in-out;
+transition: width 0.4s ease-in-out;
+}
+.search input[type=text]:focus {
+width: 20%;
+}
+#admin{
+margin: auto;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+#admin #part2 {
+background-color: white;
+display: inline-block;
+border: 5px solid Red;
+width: 60%;
+padding: 50px;
+text-align: center;
+float: right;
+
+}
+#admin #part1 {
+display: inline-block;
+border: 5px solid Orange;
+padding: 50px;
+width: 20%;
+text-align: center;
+float:left;
+position: relative;
+
+}
+footer {
+padding: 0.5px;
+
+background-color: #5D0AAB;
+margin-top: 50px;
+
+
+bottom: 0;
+}
+footer .Copyright{
+color: white;
+display: inline-block;
+margin-left: 20px;
+text-align: left;
+}
+footer .author{
+margin-right: 10px;
+display: inline-block;
+color: white;
+text-align: right;
+}
+form select,
+form label,
+form input,
+form textarea {
+float: left;
+width: 200px;
+padding: 10px;
+margin-top: 20px;
+}
+form label {
+clear: left;
+}
+textarea {
+height: 100px;
+}
+form input[type="text"],
+form input[type="password"],
+textarea {
+color: #999;
+font-family: verdana, sans-serif
+}
+input[type="submit"] {
+clear: both;
+margin-left: 220px;
+width: 220px;
+}
+table {
+width: 100%;
+margin-top: 20px;
+}
+tr{
+text-align: center;
+}
+td {
+padding: 5px;
+border-bottom: 1px solid #333;
+}
+.article{
+float: left;
+margin:auto;
+width: 100%;
+
+
+
+}
+.vertline img{
+border: 5px solid white;
+z-index: -1; /* hide shadow behind image */
+-webkit-box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+-moz-box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+
+}
+.article img{
+height: 230px;
+width: 230px;
+}
+.drawings a,.painting a,.carving a,.sculpture a,.photographics a{
+color: white;
+}
+.drawings, .painting, .carving{
+display: inline-block;
+border: 8px solid white;
+position: relative;
+}
+.sculpture, .photographics{
+display: inline-block;
+position: relative;
+border: 8px solid white;
+}
+.bottom{
+position: absolute;
+top: 88%;
+left: 50%;
+transform: translate(-50%, -50%);
+background: rgba(0, 0, 0, 0.5);
+width: 230px;
+}
+#admin #part2 h1{
+text-decoration-color: underline;
+border-bottom: 5px solid red;
+}
+.vertline img{
+width: 300px;
+height: 300px;
+}
+.left{
+padding: 2%;
+position: absolute;
+font-size: 25px;
+}
+.left li {
+line-height: 50px;
+}
+.left img {
+width: 100px;
+height: 100px;
+}
+}

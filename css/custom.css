@@ -1,0 +1,38 @@
+.side {
+float: left;
+display: inline-block;
+border: 5px solid black;
+padding: 40px;
+font-size: 25px;
+float: left;
+width: 20%;
+
+}
+.side img{
+
+}
+.dashboard{
+
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+.dashboard  li{
+color: black;
+text-decoration: none;
+list-style-type: none;
+}
+.log {
+float: right;
+}
+.main{
+border: 5px solid black;
+padding: 50px;
+width: 80%;
+display: inline-block;
+float: right;
+text-align: center;
+}
+footer{
+color: white;
+}
